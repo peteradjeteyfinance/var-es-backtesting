@@ -1,0 +1,17 @@
+,value
+model,FHS
+var99_limit_usd,2500000
+var_warning_usd,2000000.0
+es99_limit_usd,3500000
+days_monitored,4508
+days_green,3318
+days_amber,483
+days_over_var_limit,707
+days_over_es_limit,644
+var_limit_episodes,23
+var_exceptions,61
+losses_beyond_es,21
+latest_var_usd,953707.6761203699
+latest_es_usd,1603121.95116303
+latest_utilisation,0.381483070448148
+latest_model_zone,green

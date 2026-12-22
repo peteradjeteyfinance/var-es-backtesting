@@ -1,0 +1,164 @@
+date,event,detail,action
+2008-02-06,VaR early warning,utilisation 82%,Risk manager reviews positions and drivers with PM
+2008-03-12,VaR early warning,utilisation 80%,Risk manager reviews positions and drivers with PM
+2008-03-19,VaR early warning,utilisation 90%,Risk manager reviews positions and drivers with PM
+2008-07-09,VaR exception,"loss $1,595,050 vs VaR $1,309,556",Log exception; explain driver in daily risk report
+2008-09-04,VaR exception,"loss $1,832,100 vs VaR $1,429,616",Log exception; explain driver in daily risk report
+2008-09-09,VaR exception,"loss $2,133,017 vs VaR $1,884,012",Log exception; explain driver in daily risk report
+2008-09-09,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2008-09-10,VaR limit breach,"99% VaR $2,524,476 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2008-09-15,Loss beyond ES,"loss $2,923,200 vs ES $2,873,259",Immediate investigation: P&L attribution and data check
+2008-09-15,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2008-09-16,VaR limit breach,"99% VaR $3,004,967 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2008-09-16,ES limit breach,"99% ES $3,874,592 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2008-09-29,Loss beyond ES,"loss $6,731,550 vs ES $4,942,537",Immediate investigation: P&L attribution and data check
+2008-09-29,Backtest amber zone,5 exceptions in 250 days,Model validation review
+2009-07-31,VaR limit breach,"99% VaR $2,579,060 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2009-07-31,ES limit breach,"99% ES $3,621,733 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2009-08-18,VaR limit breach,"99% VaR $2,511,437 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2009-08-18,ES limit breach,"99% ES $3,526,770 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2009-10-29,VaR early warning,utilisation 87%,Risk manager reviews positions and drivers with PM
+2009-10-30,ES limit breach,"99% ES $3,536,041 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2009-11-02,VaR limit breach,"99% VaR $2,509,186 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2009-11-10,ES limit breach,"99% ES $3,554,304 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2010-02-04,VaR exception,"loss $2,229,433 vs VaR $1,788,339",Log exception; explain driver in daily risk report
+2010-02-05,VaR limit breach,"99% VaR $2,545,687 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2010-02-17,VaR limit breach,"99% VaR $2,502,038 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2010-04-27,VaR exception,"loss $1,682,350 vs VaR $1,475,120",Log exception; explain driver in daily risk report
+2010-04-30,VaR early warning,utilisation 83%,Risk manager reviews positions and drivers with PM
+2010-05-07,VaR limit breach,"99% VaR $2,933,974 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2010-05-07,ES limit breach,"99% ES $3,526,881 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2010-05-11,ES limit breach,"99% ES $4,351,791 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2010-07-08,ES limit breach,"99% ES $3,837,188 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2010-07-19,ES limit breach,"99% ES $3,556,208 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2010-07-23,ES limit breach,"99% ES $3,613,182 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2010-08-12,VaR limit breach,"99% VaR $2,622,536 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2010-09-02,VaR early warning,utilisation 90%,Risk manager reviews positions and drivers with PM
+2011-03-15,VaR exception,"loss $1,176,917 vs VaR $1,174,330",Log exception; explain driver in daily risk report
+2011-05-05,Loss beyond ES,"loss $1,467,183 vs ES $1,317,441",Immediate investigation: P&L attribution and data check
+2011-07-27,VaR exception,"loss $1,403,567 vs VaR $1,385,241",Log exception; explain driver in daily risk report
+2011-08-04,Loss beyond ES,"loss $3,047,667 vs ES $1,837,413",Immediate investigation: P&L attribution and data check
+2011-08-05,VaR early warning,utilisation 93%,Risk manager reviews positions and drivers with PM
+2011-08-08,Loss beyond ES,"loss $4,290,217 vs ES $3,179,141",Immediate investigation: P&L attribution and data check
+2011-08-08,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2011-08-08,Backtest amber zone,5 exceptions in 250 days,Model validation review
+2011-08-09,VaR limit breach,"99% VaR $3,996,402 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2011-08-09,ES limit breach,"99% ES $5,150,236 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2012-03-06,VaR exception,"loss $1,225,233 vs VaR $1,035,948",Log exception; explain driver in daily risk report
+2013-02-25,VaR exception,"loss $883,850 vs VaR $806,888",Log exception; explain driver in daily risk report
+2013-04-15,Loss beyond ES,"loss $1,515,817 vs ES $1,148,270",Immediate investigation: P&L attribution and data check
+2013-05-22,VaR exception,"loss $1,036,817 vs VaR $888,309",Log exception; explain driver in daily risk report
+2013-05-31,VaR exception,"loss $1,112,700 vs VaR $1,095,985",Log exception; explain driver in daily risk report
+2013-06-19,VaR exception,"loss $1,491,633 vs VaR $1,451,151",Log exception; explain driver in daily risk report
+2013-06-19,Backtest amber zone,5 exceptions in 250 days,Model validation review
+2013-06-20,VaR exception,"loss $2,564,817 vs VaR $1,743,844",Log exception; explain driver in daily risk report
+2013-06-20,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2013-06-21,VaR early warning,utilisation 100%,Risk manager reviews positions and drivers with PM
+2013-06-21,ES limit breach,"99% ES $3,707,843 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2013-07-12,VaR early warning,utilisation 86%,Risk manager reviews positions and drivers with PM
+2014-01-24,VaR exception,"loss $959,017 vs VaR $864,507",Log exception; explain driver in daily risk report
+2014-03-19,VaR exception,"loss $888,933 vs VaR $877,569",Log exception; explain driver in daily risk report
+2014-07-31,Loss beyond ES,"loss $991,200 vs ES $699,300",Immediate investigation: P&L attribution and data check
+2014-09-12,VaR exception,"loss $907,083 vs VaR $768,588",Log exception; explain driver in daily risk report
+2015-03-06,VaR exception,"loss $1,568,167 vs VaR $1,135,300",Log exception; explain driver in daily risk report
+2015-03-23,VaR early warning,utilisation 84%,Risk manager reviews positions and drivers with PM
+2015-08-21,Loss beyond ES,"loss $1,413,733 vs ES $1,253,308",Immediate investigation: P&L attribution and data check
+2015-08-24,Loss beyond ES,"loss $2,471,900 vs ES $1,832,375",Immediate investigation: P&L attribution and data check
+2015-08-24,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2015-08-25,VaR early warning,utilisation 89%,Risk manager reviews positions and drivers with PM
+2015-08-28,ES limit breach,"99% ES $3,583,104 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2015-09-02,VaR limit breach,"99% VaR $2,603,553 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2015-09-02,ES limit breach,"99% ES $3,751,051 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2016-01-25,VaR early warning,utilisation 81%,Risk manager reviews positions and drivers with PM
+2016-06-24,Loss beyond ES,"loss $2,212,267 vs ES $1,820,584",Immediate investigation: P&L attribution and data check
+2016-06-27,VaR early warning,utilisation 87%,Risk manager reviews positions and drivers with PM
+2016-09-09,Loss beyond ES,"loss $1,844,617 vs ES $1,512,289",Immediate investigation: P&L attribution and data check
+2016-12-14,VaR exception,"loss $1,150,633 vs VaR $923,584",Log exception; explain driver in daily risk report
+2017-03-02,VaR exception,"loss $641,617 vs VaR $599,039",Log exception; explain driver in daily risk report
+2017-03-08,VaR exception,"loss $882,083 vs VaR $740,577",Log exception; explain driver in daily risk report
+2017-03-08,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2017-03-08,Backtest amber zone,5 exceptions in 250 days,Model validation review
+2017-08-10,VaR exception,"loss $791,167 vs VaR $743,447",Log exception; explain driver in daily risk report
+2017-08-10,Backtest amber zone,5 exceptions in 250 days,Model validation review
+2018-02-02,VaR exception,"loss $1,259,183 vs VaR $859,923",Log exception; explain driver in daily risk report
+2018-02-05,Loss beyond ES,"loss $1,900,700 vs ES $1,791,557",Immediate investigation: P&L attribution and data check
+2018-02-05,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2018-02-05,Backtest amber zone,5 exceptions in 250 days,Model validation review
+2018-02-09,VaR early warning,utilisation 93%,Risk manager reviews positions and drivers with PM
+2018-10-04,VaR exception,"loss $756,267 vs VaR $739,125",Log exception; explain driver in daily risk report
+2018-10-10,Loss beyond ES,"loss $1,493,033 vs ES $1,050,167",Immediate investigation: P&L attribution and data check
+2018-10-10,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2018-12-26,VaR early warning,utilisation 83%,Risk manager reviews positions and drivers with PM
+2019-05-07,VaR exception,"loss $1,025,633 vs VaR $890,780",Log exception; explain driver in daily risk report
+2019-08-05,VaR exception,"loss $1,232,817 vs VaR $983,361",Log exception; explain driver in daily risk report
+2020-01-27,VaR exception,"loss $857,000 vs VaR $707,785",Log exception; explain driver in daily risk report
+2020-02-24,Loss beyond ES,"loss $1,630,350 vs ES $1,114,904",Immediate investigation: P&L attribution and data check
+2020-02-25,VaR exception,"loss $1,478,717 vs VaR $1,441,771",Log exception; explain driver in daily risk report
+2020-02-25,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2020-02-25,Backtest amber zone,5 exceptions in 250 days,Model validation review
+2020-02-27,VaR exception,"loss $2,420,567 vs VaR $1,772,190",Log exception; explain driver in daily risk report
+2020-02-27,Clustered exceptions,3 exceptions in 5 days,Investigate whether model is lagging volatility
+2020-02-28,VaR limit breach,"99% VaR $2,698,539 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2020-02-28,ES limit breach,"99% ES $3,564,946 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2020-03-03,ES limit breach,"99% ES $3,991,984 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2020-03-09,Loss beyond ES,"loss $5,431,867 vs ES $4,368,489",Immediate investigation: P&L attribution and data check
+2020-03-12,VaR exception,"loss $6,569,283 vs VaR $6,538,986",Log exception; explain driver in daily risk report
+2020-03-12,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2020-09-04,VaR early warning,utilisation 84%,Risk manager reviews positions and drivers with PM
+2020-09-22,VaR limit breach,"99% VaR $2,529,092 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2020-09-24,VaR limit breach,"99% VaR $2,656,722 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2020-09-24,ES limit breach,"99% ES $3,518,957 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2020-09-29,ES limit breach,"99% ES $3,524,825 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2020-10-27,VaR early warning,utilisation 81%,Risk manager reviews positions and drivers with PM
+2020-10-28,VaR exception,"loss $1,992,033 vs VaR $1,981,087",Log exception; explain driver in daily risk report
+2020-10-29,VaR limit breach,"99% VaR $2,587,518 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2020-11-03,VaR limit breach,"99% VaR $2,614,442 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2020-11-05,ES limit breach,"99% ES $3,503,219 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2020-11-10,ES limit breach,"99% ES $3,597,947 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2021-02-02,VaR early warning,utilisation 85%,Risk manager reviews positions and drivers with PM
+2021-02-25,VaR exception,"loss $1,625,750 vs VaR $1,579,035",Log exception; explain driver in daily risk report
+2021-02-26,VaR early warning,utilisation 83%,Risk manager reviews positions and drivers with PM
+2021-03-19,VaR early warning,utilisation 92%,Risk manager reviews positions and drivers with PM
+2021-11-26,Loss beyond ES,"loss $1,926,333 vs ES $1,609,032",Immediate investigation: P&L attribution and data check
+2021-11-29,VaR early warning,utilisation 84%,Risk manager reviews positions and drivers with PM
+2022-01-06,VaR early warning,utilisation 86%,Risk manager reviews positions and drivers with PM
+2022-01-19,VaR early warning,utilisation 81%,Risk manager reviews positions and drivers with PM
+2022-02-01,VaR early warning,utilisation 82%,Risk manager reviews positions and drivers with PM
+2022-02-10,VaR early warning,utilisation 85%,Risk manager reviews positions and drivers with PM
+2022-02-24,VaR early warning,utilisation 80%,Risk manager reviews positions and drivers with PM
+2022-02-28,VaR early warning,utilisation 84%,Risk manager reviews positions and drivers with PM
+2022-03-18,VaR early warning,utilisation 85%,Risk manager reviews positions and drivers with PM
+2022-04-06,VaR early warning,utilisation 82%,Risk manager reviews positions and drivers with PM
+2022-04-25,VaR early warning,utilisation 83%,Risk manager reviews positions and drivers with PM
+2022-04-29,VaR early warning,utilisation 83%,Risk manager reviews positions and drivers with PM
+2022-05-05,VaR limit breach,"99% VaR $2,571,324 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2022-05-06,ES limit breach,"99% ES $3,815,405 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2022-06-10,VaR limit breach,"99% VaR $2,536,165 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2022-06-13,ES limit breach,"99% ES $3,695,820 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2022-06-13,VaR exception,"loss $2,885,467 vs VaR $2,725,118",Log exception; explain driver in daily risk report
+2022-07-18,ES limit breach,"99% ES $3,505,245 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2022-07-20,ES limit breach,"99% ES $3,526,550 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2022-07-28,VaR limit breach,"99% VaR $2,508,246 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2022-08-03,VaR limit breach,"99% VaR $2,514,121 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2022-09-13,VaR exception,"loss $2,239,567 vs VaR $2,227,963",Log exception; explain driver in daily risk report
+2022-09-14,VaR limit breach,"99% VaR $2,683,605 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2022-09-26,ES limit breach,"99% ES $3,546,363 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2023-01-09,VaR limit breach,"99% VaR $2,690,633 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2023-03-08,VaR early warning,utilisation 81%,Risk manager reviews positions and drivers with PM
+2023-03-10,VaR early warning,utilisation 80%,Risk manager reviews positions and drivers with PM
+2023-09-21,Loss beyond ES,"loss $1,464,217 vs ES $1,430,331",Immediate investigation: P&L attribution and data check
+2024-02-13,VaR exception,"loss $1,293,350 vs VaR $1,091,310",Log exception; explain driver in daily risk report
+2024-04-10,Loss beyond ES,"loss $1,451,433 vs ES $1,131,860",Immediate investigation: P&L attribution and data check
+2024-04-30,VaR exception,"loss $1,137,900 vs VaR $1,119,503",Log exception; explain driver in daily risk report
+2024-07-24,VaR exception,"loss $979,850 vs VaR $932,822",Log exception; explain driver in daily risk report
+2024-07-24,Backtest amber zone,5 exceptions in 250 days,Model validation review
+2024-08-05,VaR exception,"loss $1,381,200 vs VaR $1,144,921",Log exception; explain driver in daily risk report
+2024-10-21,VaR exception,"loss $797,483 vs VaR $775,856",Log exception; explain driver in daily risk report
+2024-12-18,Loss beyond ES,"loss $2,078,533 vs ES $1,084,488",Immediate investigation: P&L attribution and data check
+2025-03-06,VaR exception,"loss $1,040,067 vs VaR $1,030,272",Log exception; explain driver in daily risk report
+2025-04-03,Loss beyond ES,"loss $2,239,333 vs ES $1,692,394",Immediate investigation: P&L attribution and data check
+2025-04-04,Loss beyond ES,"loss $3,376,083 vs ES $2,898,026",Immediate investigation: P&L attribution and data check
+2025-04-04,Clustered exceptions,2 exceptions in 5 days,Investigate whether model is lagging volatility
+2025-04-07,VaR limit breach,"99% VaR $2,962,455 vs limit $2,500,000",Notify CRO same day; PM to reduce risk or request temporary limit increase
+2025-04-07,ES limit breach,"99% ES $4,827,782 vs limit $3,500,000",Escalate tail-risk exposure; run stress scenarios
+2025-10-10,VaR exception,"loss $1,174,533 vs VaR $756,389",Log exception; explain driver in daily risk report
